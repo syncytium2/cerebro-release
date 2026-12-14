@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+tsconfig.tsbuildinfo
+__pycache__/
+tools/.venv/
+
+# Real lab recordings and everything derived from them. Not committed: they
+# are the lab's, and they are large. The oracle suites skip when these are
+# absent, so a green run on a fresh clone does not cover them. See README.
+data/oracle/
+*.pxp
+*.dat
+*.abf
+
+# Pages and other output made from the lab data.
+out/
+
+# Sweeps exported by tools/nwb_icephys.py (docs/cc-sweeps.md): made from recordings, so not committed either.
+data/cc/
+*.cc.f32
+data/fixtures-cc/
+dist-public/

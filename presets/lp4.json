@@ -1,0 +1,28 @@
+{
+  "format": "cerebro-settings",
+  "version": 1,
+  "name": "lp4",
+  "note": "lp3 with one setting Igor does not have, a measurement only: the events are exactly lp3's, then for each, when the smoothed trace is still going deeper at the end of the 2 ms peak search window, the walk follows it down until it stops getting deeper, at most 1 ms further and never past the next event's derivative peak, and the point reached is the peak (event time and amplitude) if it is deeper than the window's. Found on 20240813b at 2056.8556 s, a full spike measured at -20.8 pA (-75.7 pA at its trough) because a noise crossing just before it started the window. On the 77 focus cells' files of 2026-12-04 this moves 33 kept events in 4 cells, by 0.8 ms or less; counts are unchanged. Everything else is lp3. Agreed with Tony on 2026-12-04.",
+  "signal": "A",
+  "tunedSampleInterval_s": null,
+  "params": {
+    "preDerivSmooth": 20,
+    "derivSmooth": 1,
+    "derivThreshold_pA_ms": 20,
+    "derivMinWidth_ms": 0.5,
+    "windowSearch_ms": 2,
+    "sign": -1,
+    "peakThreshold_pA": 50,
+    "peakSmooth": 3,
+    "areaThreshold_pA_ms": 0,
+    "baseOffset_ms": 2,
+    "baseDuration_ms": 5,
+    "traceDuration_ms": 20,
+    "traceOffset_ms": 5,
+    "followTrough_ms": 1
+  },
+  "origin": {
+    "kind": "cerebro",
+    "basedOn": "lp3"
+  }
+}

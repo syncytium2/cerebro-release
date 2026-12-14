@@ -1,0 +1,40 @@
+{
+  "title": "cerebro: electrophysiology event detection and analysis, ported from the DeFazio lab's Igor Pro procedures",
+  "upload_type": "software",
+  "version": "v338",
+  "publication_date": "2026-12-14",
+  "license": "BSD-3-Clause",
+  "creators": [
+    {
+      "name": "DeFazio, Richard Anthony",
+      "affiliation": "University of Michigan",
+      "orcid": "0000-0001-7302-7528"
+    },
+    {
+      "name": "Adams, Caroline"
+    },
+    {
+      "name": "Gibson, Amanda"
+    },
+    {
+      "name": "Penix, Jonathon"
+    }
+  ],
+  "description": "<p>cerebro detects events in loose-patch and whole-cell recordings (PatchMaster .dat), lets a person review every event, and analyses action potentials, passive properties and bursts. It is a TypeScript port of the DeFazio lab's Igor Pro procedures, tested against Igor's own output (docs/parity.md), and runs in a web browser or from the command line.</p><p>Developed with the assistance of Anthropic's Claude models (Opus 5, Opus 5.5, Fable 5.2). Every detected event used in the lab's results was reviewed by a person.</p><p>BSD 3-Clause, except src/core/ipfx.ts, a port of part of the Allen Institute's IPFX under the Allen Institute Software License (NOTICE.md, LICENSES/).</p>",
+  "keywords": [
+    "electrophysiology",
+    "loose patch",
+    "action potential detection",
+    "burst analysis",
+    "PatchMaster",
+    "Igor Pro"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AllenInstitute/ipfx",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "access_right": "open"
+}

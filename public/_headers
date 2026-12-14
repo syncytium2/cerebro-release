@@ -1,0 +1,21 @@
+# Response headers for the site on Cloudflare (Vite copies this file into the build).
+#
+# `no-transform` on the pages stops Cloudflare from adding its analytics script at the edge, which it did to
+# another of Tony's sites without being asked. Pages only: no-transform also forbids compression, and the
+# bundle wants that.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/cc
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/cc.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

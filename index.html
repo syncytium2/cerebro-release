@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>cerebro</title>
+    <meta name="description" content="Loose-patch electrophysiology analysis in the browser. Recordings never leave your machine." />
+  </head>
+  <body>
+    <div id="root">
+      <main style="max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: system-ui, sans-serif; line-height: 1.55">
+        <h1>cerebro</h1>
+        <p>
+          A browser port of the lab's Igor Pro loose-patch analysis: read PatchMaster recordings, detect action
+          currents, review them, and join the series of a cell into one stream of event times. Recordings are read on
+          this computer and are never uploaded.
+        </p>
+        <p><em>Loading the app… it requires JavaScript.</em></p>
+      </main>
+    </div>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>

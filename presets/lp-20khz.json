@@ -1,0 +1,27 @@
+{
+  "format": "cerebro-settings",
+  "version": 1,
+  "name": "lp-20khz",
+  "note": "Loose patch at 20 kHz. The settings cell 20260115a was detected with in Igor in January 2026: lp2 with the derivative threshold raised to 75 pA/ms and the peak threshold lowered to 25 pA. The derivative threshold, the three smoothing settings and the window lengths are established from Igor's stored output (docs/parity.md); the peak threshold of 25 pA and the area threshold of 0 are what the experiment file says and are not established. Saved as a preset on 2026-11-11 with Tony's agreement.",
+  "signal": "A",
+  "tunedSampleInterval_s": 0.00005,
+  "params": {
+    "preDerivSmooth": 5,
+    "derivSmooth": 1,
+    "derivThreshold_pA_ms": 75,
+    "derivMinWidth_ms": 0.5,
+    "windowSearch_ms": 2,
+    "sign": -1,
+    "peakThreshold_pA": 25,
+    "peakSmooth": 3,
+    "areaThreshold_pA_ms": 0,
+    "baseOffset_ms": 2,
+    "baseDuration_ms": 5,
+    "traceDuration_ms": 20,
+    "traceOffset_ms": 5
+  },
+  "origin": {
+    "kind": "cerebro",
+    "basedOn": "lp2"
+  }
+}

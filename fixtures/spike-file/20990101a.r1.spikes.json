@@ -1,0 +1,102 @@
+{
+  "format": "cerebro-spikes",
+  "version": 1,
+  "cell": "20990101a",
+  "revision": 1,
+  "source": {
+    "kind": "patchmaster",
+    "file": "20990101a.dat",
+    "bytes": 123456,
+    "version": "synthetic",
+    "precision": "float64",
+    "note": null
+  },
+  "timeZero": {
+    "series": 2,
+    "wave": "20990101ag1s2sw1t1",
+    "patchmasterTime": 5432789907.3182,
+    "localClock": "2099-01-01T12:18:27.318",
+    "chosenBy": "synthetic example: series 1 was a movement restart"
+  },
+  "units": "s",
+  "n": 7,
+  "sha256": "d0a16fe1ff0559bb8c0833a5b2f46d33bea28678a3bbfbe5ea14db1986a6e320",
+  "duration_s": 4300.25,
+  "recorded_s": 4200.25,
+  "gaps": [
+    {
+      "start_s": 1500.125,
+      "end_s": 1600.125
+    }
+  ],
+  "series": [
+    {
+      "series": 2,
+      "wave": "20990101ag1s2sw1t1",
+      "label": "LP 60min",
+      "offset_s": 0,
+      "duration_s": 1500.125,
+      "sampleInterval_s": 0.00005,
+      "events": 5
+    },
+    {
+      "series": 3,
+      "wave": "20990101ag1s3sw1t1",
+      "label": "LP 60min",
+      "offset_s": 1600.125,
+      "duration_s": 2700.125,
+      "sampleInterval_s": 0.00005,
+      "events": 2
+    }
+  ],
+  "excluded": [
+    {
+      "series": 1,
+      "wave": "20990101ag1s1sw1t1",
+      "label": "LP 60min",
+      "reason": "before t = 0: imaging was restarted"
+    }
+  ],
+  "detection": {
+    "preset": "lp3.ibt",
+    "overrides": {
+      "peakThreshold_pA": 20
+    },
+    "settings": {
+      "preDerivSmooth": 20,
+      "derivSmooth": 1,
+      "derivThreshold_pA_ms": 20,
+      "derivMinWidth_ms": 0.5,
+      "windowSearch_ms": 2,
+      "sign": -1,
+      "peakThreshold_pA": 20,
+      "peakSmooth": 3,
+      "areaThreshold_pA_ms": 0,
+      "baseOffset_ms": 2,
+      "baseDuration_ms": 5,
+      "traceDuration_ms": 20,
+      "traceOffset_ms": 5
+    }
+  },
+  "review": {
+    "reviewed": true,
+    "by": "td",
+    "at": "2099-01-02T15:00:00.000Z",
+    "rejected": 3,
+    "added": 1
+  },
+  "provenance": {
+    "tool": "cerebro spikeFile.test.ts",
+    "commit": null,
+    "created": "2099-01-02T15:00:00.000Z"
+  },
+  "times": [
+    0.30000000000000004,
+    0.3333333333333333,
+    59.71940000000001,
+    872.7578000000001,
+    1371.1700500488282,
+    2828.7945003250125,
+    4199.899999
+  ]
+}

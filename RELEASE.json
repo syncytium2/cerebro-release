@@ -1,0 +1,526 @@
+{
+  "tool": "cerebro tools/release_mirror.py",
+  "toolVersion": "v338",
+  "toolVersionDate": "2026-12-14",
+  "toolCommit": "13c95af6bb0e61178dd5d846ac141b54264bbfd7",
+  "born": "2026-09-18",
+  "made": "2026-12-14T18:12:28Z",
+  "version": "v338",
+  "versionDate": "2026-12-14",
+  "commit": "13c95af6bb0e61178dd5d846ac141b54264bbfd7",
+  "included": [
+    "LICENSE",
+    "LICENSES",
+    "NOTICE.md",
+    "README.md",
+    "CITATION.cff",
+    ".zenodo.json",
+    ".gitignore",
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json",
+    "vite.config.ts",
+    "index.html",
+    "cc.html",
+    "methods.html",
+    "tour.html",
+    "public",
+    "src",
+    "scripts",
+    "tools",
+    "presets",
+    "fixtures",
+    "reference",
+    "portable",
+    "docs/adr",
+    "docs/parity.md",
+    "docs/spike-file.md",
+    "docs/igor-releases.md",
+    "docs/other-machines.md",
+    "docs/cc-qc.md",
+    "docs/cc-sweeps.md",
+    "docs/heka-recover.md",
+    "docs/firing-cohorts.md",
+    "docs/release.md"
+  ],
+  "includedButAbsentAtCommit": [],
+  "excluded": [
+    "scripts/deploy.mjs",
+    "scripts/site-check.mjs",
+    "scripts/public-build-check.mjs",
+    "scripts/pair-imaging.ts",
+    "scripts/pairing-tables.ts",
+    "scripts/close-pairs.ts",
+    "tools/stamp_pairing.py",
+    "tools/igor_settings_survey.py",
+    "tools/release_mirror.py"
+  ],
+  "publicModules": [
+    "src/app/builtInPairing.ts",
+    "src/app/priorityList.ts"
+  ],
+  "checks": {
+    "labNamesLookedFor": 498,
+    "filesWithLabReferences": 46,
+    "filesWithEmails": 0,
+    "labReferences": "released, Tony 2026-12-14 (option A)",
+    "hits": [
+      {
+        "file": "README.md",
+        "lab_names": [
+          "20240827a",
+          "20260115a"
+        ],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/firing-cohorts.md",
+        "lab_names": [
+          "20240827a",
+          "20240930_65",
+          "20241002_72",
+          "20241212_131",
+          "20250808_183",
+          "20250925_231",
+          "20260303_296",
+          "20260630_325",
+          "20260702_338",
+          "20260917_415",
+          "20261020_439",
+          "20261023_448"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/heka-recover.md",
+        "lab_names": [
+          "20250925_231",
+          "20250925a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/other-machines.md",
+        "lab_names": [],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/parity.md",
+        "lab_names": [
+          "20240814a",
+          "20240827a",
+          "20250724b",
+          "20250826a",
+          "20250925a",
+          "20260115a",
+          "20260121a",
+          "20260121a.dat",
+          "20260121b",
+          "20260121b.dat",
+          "20260225a",
+          "20260303a"
+        ],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/release.md",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/spike-file.md",
+        "lab_names": [
+          "20240814a",
+          "20241211_127",
+          "20250808b",
+          "20250826_190",
+          "20250826a",
+          "20250826b",
+          "20250827a",
+          "20250912c",
+          "20260115a",
+          "20260121a",
+          "20260122_259",
+          "20260130_270",
+          "20260130c",
+          "20260226_285",
+          "20260303_290"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-11-5c72-lab-recordings-and-everything-derived-from-them-are-never-co.md",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-12-0bed-burst-intervals-default-to-double-precision-the-lab-s-curren.md",
+        "lab_names": [
+          "20240827a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-12-3b2c-the-app-starts-dark-with-pages-on-a-bar-and-settings-in-a-le.md",
+        "lab_names": [
+          "20261020b"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-13-2cb2-the-cell-list-marks-priority-cells-and-does-not-say-why.md",
+        "lab_names": [
+          "20261026a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-13-35a9-a-saved-review-is-taken-up-again-by-detecting-again-with-the.md",
+        "lab_names": [
+          "20240813b",
+          "20240827a",
+          "20260925b",
+          "20261026a",
+          "20261027a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-13-f90a-the-detector-is-not-revised-while-igor-based-detection-data.md",
+        "lab_names": [
+          "20240813b",
+          "20240814b",
+          "20241122b",
+          "20250912c",
+          "20250926a",
+          "20260115a",
+          "20260226c",
+          "20260303a",
+          "20260303as1",
+          "20260303c"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-11-14-c89e-ap-threshold-by-the-first-derivative-and-by-the-second-deriv.md",
+        "lab_names": [],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-12-03-44e8-a-patchmaster-recording-broken-by-a-crash-is-recovered-into.md",
+        "lab_names": [
+          "20250826a",
+          "20250925_231",
+          "20250925a",
+          "20250925b",
+          "20260303a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-12-06-636b-calcium-is-drawn-beside-the-loose-patch-trace-and-events-on.md",
+        "lab_names": [
+          "20260924_418",
+          "20260924a",
+          "20260924a.r1.spikes.json"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-12-06-f828-the-public-site-is-deployed-the-way-tony-s-other-sites-are-t.md",
+        "lab_names": [
+          "20240813b",
+          "20260115a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-12-08-37ed-a-newcomer-with-a-folder-of-dat-files-gets-a-working-page-in.md",
+        "lab_names": [
+          "20260121a",
+          "20260121a.dat"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "docs/adr/2026-12-14-fce0-cerebro-is-cited-through-a-public-release-mirror-archived-on.md",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "scripts/cell-list-check.mjs",
+        "lab_names": [
+          "20260917a",
+          "20260917a.dat",
+          "20260917as1",
+          "20260917as1.r1.spikes.json",
+          "20260917as3",
+          "20260917as3.r1.spikes.json"
+        ],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "scripts/check-machine.mjs",
+        "lab_names": [],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "scripts/firing.ts",
+        "lab_names": [
+          "20260630_325",
+          "20260702_338"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "scripts/package-app.mjs",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "scripts/survey-detect.ts",
+        "lab_names": [
+          "20260303a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/app/Library.tsx",
+        "lab_names": [
+          "20260917a",
+          "20260917as1",
+          "20260917as3"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/app/tour/live.test.ts",
+        "lab_names": [
+          "20260924a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/apQc.oracle.test.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/average.ts",
+        "lab_names": [
+          "20260303a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/burst.oracle.test.ts",
+        "lab_names": [
+          "20240827a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/burst.test.ts",
+        "lab_names": [
+          "20240827a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/collect.ts",
+        "lab_names": [
+          "20260121a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/detect.20khz.oracle.test.ts",
+        "lab_names": [
+          "20260115a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/detect.psc.oracle.test.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/fileProblem.test.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/fileProblem.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/hekaRecover.ts",
+        "lab_names": [
+          "20250826a",
+          "20250925b",
+          "20250925b.dat",
+          "20260303a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/hekaStim.data.test.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox",
+          "Richard DeFazio"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/pairing.ts",
+        "lab_names": [
+          "20260629b"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/priorityFile.test.ts",
+        "lab_names": [
+          "20240813b",
+          "20240814a",
+          "20261020a",
+          "20261020b"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/settings.test.ts",
+        "lab_names": [
+          "20260121a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/spikeFile.ts",
+        "lab_names": [
+          "20250827_199",
+          "20260121a",
+          "20260303a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "src/core/timingWindows.oracle.test.ts",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "src/core/tune.test.ts",
+        "lab_names": [
+          "20260121a"
+        ],
+        "paths": [],
+        "emails": []
+      },
+      {
+        "file": "tools/dropbox_hash.py",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "tools/pxp_ap_oracle.py",
+        "lab_names": [],
+        "paths": [
+          "Dropbox"
+        ],
+        "emails": []
+      },
+      {
+        "file": "tools/adr/adr.py",
+        "lab_names": [],
+        "paths": [
+          "C:/Users/"
+        ],
+        "emails": []
+      }
+    ]
+  }
+}

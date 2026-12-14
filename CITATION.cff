@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use cerebro, please cite the release you used, by its DOI."
+title: "cerebro: electrophysiology event detection and analysis, ported from the DeFazio lab's Igor Pro procedures"
+type: software
+version: "v338"
+date-released: "2026-12-14"
+license: BSD-3-Clause
+authors:
+  - family-names: DeFazio
+    given-names: Richard Anthony
+    affiliation: University of Michigan
+    orcid: "https://orcid.org/0000-0001-7302-7528"
+  - family-names: Adams
+    given-names: Caroline
+  - family-names: Gibson
+    given-names: Amanda
+  - family-names: Penix
+    given-names: Jonathon
+abstract: >-
+  cerebro detects events in loose-patch and whole-cell recordings (PatchMaster .dat), lets a person review every
+  event, and analyses action potentials, passive properties and bursts. It is a TypeScript port of the lab's Igor Pro
+  procedures, tested against Igor's own output (docs/parity.md), and runs in a web browser or from the command line.
+  Developed with the assistance of Anthropic's Claude models (Opus 5, Opus 5.5, Fable 5.2); every detected event used
+  in the lab's results was reviewed by a person.
+keywords:
+  - electrophysiology
+  - loose patch
+  - action potential detection
+  - burst analysis
+  - PatchMaster
+  - Igor Pro
+references:
+  - type: software
+    title: IPFX
+    authors:
+      - name: Allen Institute for Brain Science
+    url: "https://github.com/AllenInstitute/ipfx"
+    version: "2.1.2"
+    notes: "src/core/ipfx.ts ports part of IPFX, under the Allen Institute Software License (LICENSES/)."
